@@ -171,6 +171,21 @@
             margin-top: 40px;
         }
 
+        .footer-authors {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        .footer-authors a {
+            color: #4e54c8;
+            text-decoration: none;
+        }
+
+        .footer-authors a:hover {
+            text-decoration: underline;
+        }
+
         /* Демо страница стили */
         .demo-container {
             max-width: 800px;
@@ -476,7 +491,11 @@
         </div>
 
         <div class="footer">
-            <p>© 2024 Школьный Навигационный Бот</p>
+            <p>© 2026 Школьный Навигационный Бот</p>
+            <div class="footer-authors">
+                by <a href="https://github.com/yakutc" target="_blank">yakutc</a> and 
+                <a href="https://github.com/IvanMandrygin" target="_blank">Ivan Mandrygin</a>
+            </div>
             <p style="margin-top: 10px;">
                 <a href="#" onclick="showJSONData()" style="color: #666;">API</a> • 
                 <a href="#" onclick="showDemoPage()" style="color: #666;">Демо</a>
@@ -528,6 +547,14 @@
                 <li>Интеграция с электронным дневником</li>
             </ul>
         </div>
+        
+        <div class="footer" style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px;">
+            <p>© 2026 Школьный Навигационный Бот</p>
+            <div class="footer-authors">
+                by <a href="https://github.com/yakutc" target="_blank">yakutc</a> and 
+                <a href="https://github.com/IvanMandrygin" target="_blank">Ivan Mandrygin</a>
+            </div>
+        </div>
     </div>
 
     <!-- JSON данные (скрыты по умолчанию) -->
@@ -535,6 +562,14 @@
         <a href="#" onclick="showMainPage()" class="back-link">← Назад</a>
         <h1>📊 Данные проекта в формате JSON</h1>
         <pre id="json-data" style="background: #f8f9ff; padding: 20px; border-radius: 10px; overflow: auto; max-height: 600px;"></pre>
+        
+        <div class="footer" style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px;">
+            <p>© 2026 Школьный Навигационный Бот</p>
+            <div class="footer-authors">
+                by <a href="https://github.com/yakutc" target="_blank">yakutc</a> and 
+                <a href="https://github.com/IvanMandrygin" target="_blank">Ivan Mandrygin</a>
+            </div>
+        </div>
     </div>
 
     <script>
@@ -911,7 +946,7 @@
             // Обновляем год в футере
             document.querySelectorAll('.footer p').forEach(p => {
                 if (p.textContent.includes('©')) {
-                    p.textContent = `© ${new Date().getFullYear()} Школьный Навигационный Бот`;
+                    p.textContent = `© 2026 Школьный Навигационный Бот`;
                 }
             });
         });
